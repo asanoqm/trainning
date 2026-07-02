@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="origin-when-cross-origin">
+  <title>YouTube Videos</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f3f3f3;
+      color: #222;
+      padding: 24px;
+    }
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    h1 {
+      margin: 0 0 28px;
+      font-size: clamp(32px, 6vw, 56px);
+      line-height: 1.05;
+      letter-spacing: -0.04em;
+    }
+    .video-list {
+      display: grid;
+      gap: 28px;
+    }
+    .video-card {
+      background: #fff;
+      border-radius: 24px;
+      padding: clamp(16px, 3.5vw, 32px);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, .08);
+    }
+    .video-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      border-radius: 20px;
+      background: #222;
+    }
+    .video-frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .fallback {
+      margin: 12px 0 0;
+      font-size: 14px;
+      line-height: 1.6;
+      color: #555;
+    }
+    .fallback a { color: inherit; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>YouTube Videos</h1>
+    <section class="video-list" aria-label="YouTube動画一覧">
+      <article class="video-card">
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube.com/embed/SGPBSqxKGAc?rel=0"
+            title="YouTube video player 1"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="origin-when-cross-origin"
+            allowfullscreen></iframe>
+        </div>
+        <p class="fallback">表示されない場合は <a href="https://www.youtube.com/watch?v=SGPBSqxKGAc" target="_blank" rel="noopener noreferrer">YouTubeで開く</a></p>
+      </article>
+
+      <article class="video-card">
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube.com/embed/jzUlLi6JFVA?rel=0"
+            title="YouTube video player 2"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="origin-when-cross-origin"
+            allowfullscreen></iframe>
+        </div>
+        <p class="fallback">表示されない場合は <a href="https://www.youtube.com/watch?v=jzUlLi6JFVA" target="_blank" rel="noopener noreferrer">YouTubeで開く</a></p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
